@@ -5,3 +5,4 @@ Welcome to the boj-study-koreapas wiki!
 * [2022.02.10 DP](https://github.com/Sunny-W-Park/boj-study-koreapas/wiki/2022.02.10-DP)
 * [2022.02.14 DP](https://github.com/Sunny-W-Park/boj-study-koreapas/wiki/2022.02.14-DP)
 * [2022.02.17 그리디](https://github.com/Sunny-W-Park/boj-study-koreapas/wiki/2022.02.17-그리디)
+* [2022.02.24 그래프이론](https://github.com/Sunny-W-Park/boj-study-koreapas/wiki/2022.02.24-그래프이론)
