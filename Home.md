@@ -8,3 +8,4 @@ Welcome to the boj-study-koreapas wiki!
 * [2022.02.24 그래프이론](https://github.com/Sunny-W-Park/boj-study-koreapas/wiki/2022.02.24-그래프이론)
 * ...
 * [2022.03.07 DFS/BFS](https://github.com/Sunny-W-Park/boj-study-koreapas/wiki/2022.03.07-DFS/BFS)
+* [2022.03.10 정렬](https://github.com/Sunny-W-Park/boj-study-koreapas/wiki/2022.03.10-정렬)
